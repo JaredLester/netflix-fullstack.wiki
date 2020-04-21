@@ -1,7 +1,7 @@
 NETFLIX SCHEMA
 
 _______________________________________________________________________
-                               accounts
+                              `accounts`
 column name  |    data type    | details
 -------------|-----------------|----------
 id          | integer        | Not null, primary key
