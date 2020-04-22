@@ -43,8 +43,7 @@
                        title: "That 70's show",
                        rating: "TV-14"
                         }
-                      },
-            
+                      },            
              episodes: {
                     10: {
                        id: 10,
