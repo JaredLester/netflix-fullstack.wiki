@@ -1,0 +1,14 @@
+* `/login`
+   * `SessionForm`
+* `/signup`
+   * `SessionForm`
+* `/myLists/:userId`
+   * `MyListIndex`
+* `/home`
+   * `TvShowIndex`
+* `/tvShows`
+   * `TvShowIndex`
+      * `TvShowIndexItem
+* `/movies`
+   * `MovieIndex`
+      * `MovieIndexItem`
