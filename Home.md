@@ -1,7 +1,7 @@
-Welcome to my Netflix Clone Home Page.
-# Netflix clone Design Documents
+Welcome to my Otakuflix Home Page.
+# Otakuflix Design Documents
  
-Netflix Clone Live
+[Otakuflix live] (https://otakuflix.herokuapp.com/#/)
 * [MVP List](https://github.com/JaredLester/netflix-fullstack/wiki/MVP-list)      
 * [Schema](https://github.com/JaredLester/netflix-fullstack/wiki/Schema-Page) 
 * [Sample State](https://github.com/JaredLester/netflix-fullstack/wiki/state)
